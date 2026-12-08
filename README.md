@@ -1,6 +1,5 @@
-Clash/Mihomo 订阅路由规则
+3x-ui自用Clash/Mihomo 订阅路由规则
 
-支持3x-ui：
 1. 开启 Clash/Mihomo 订阅；
 2. 开启 Clash 路由规则；
 3. 将 Raw /CDN 链接填入“路由规则”；
@@ -9,6 +8,8 @@ Clash/Mihomo 订阅路由规则
 
 Raw 链接：
 https://raw.githubusercontent.com/Kimi-chao/clash/main/routing.yaml
+https://raw.githubusercontent.com/Kimi-chao/clash/main/hrules-strict.yaml
 
 CDN链接：
 https://cdn.jsdelivr.net/gh/Kimi-chao/clash@main/routing.yaml
+https://cdn.jsdelivr.net/gh/Kimi-chao/clash@main/hrules-strict.yaml
