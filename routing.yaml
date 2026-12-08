@@ -1,0 +1,957 @@
+rule-providers:
+  r001_synology:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/Synology.list
+  r002_proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/Proxy.list
+  r003_ptwithvpn:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/PTWithVPN.list
+  r004_ptwithdirect:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/PTWithDirect.list
+  r005_btdownload:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/BTDownload.list
+  r006_category_ads_all:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs
+  r007_speedtest_domain_mrs_d6468ba9b1e:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Speedtest_domain-mrs_d6468ba9b1ea7b5a.mrs
+  r008_speedtest_classical_rest_f777b6b:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Speedtest_classical-rest_f777b6bb876bbcee.yaml
+  r009_longbridge:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/refs/heads/main/Rule/longbridge.list
+  r010_futu_domain:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/futu_domain.list
+  r011_futu_ip:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/bsgal1leo/ruleforge/main/Rule/futu_ip.list
+  r012_openai_classical_cda01886e7b2ee6:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_classical_cda01886e7b2ee62.yaml
+  r013_anthropic_classical_e8dc18b70475:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_classical_e8dc18b70475045a.yaml
+  r014_gemini_classical_5cce94bda31ad8d:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Gemini_classical_5cce94bda31ad8d5.yaml
+  r015_appleintelligence_domain_mrs_bcb:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/AppleIntelligence_domain-mrs_bcbaedb93771e4c3.mrs
+  r016_amazonprimevideo_classical_d392e:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/AmazonPrimeVideo_classical_d392e14ba5915e35.yaml
+  r017_hbo_domain_mrs_f7e8e0706520ca2f:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/HBO_domain-mrs_f7e8e0706520ca2f.mrs
+  r018_tvb_domain_mrs_d6b55998d937ed59:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/TVB_domain-mrs_d6b55998d937ed59.mrs
+  r019_bahamut_domain_mrs_4da946cf34cac:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Bahamut_domain-mrs_4da946cf34cacdca.mrs
+  r020_bilibili_domain_mrs_3d436f357338:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_domain-mrs_3d436f35733838ce.mrs
+  r021_bilibili_ipcidr_mrs_269042e7895b:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_ipcidr-mrs_269042e7895b4d51.mrs
+  r022_youtube_classical_59b6d0fe3b15c1:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/YouTube_classical_59b6d0fe3b15c19e.yaml
+  r023_netflix_domain_mrs_e186b4515be19:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Netflix_domain-mrs_e186b4515be192fe.mrs
+  r024_netflix_ipcidr_mrs_91e76c41ba675:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Netflix_ipcidr-mrs_91e76c41ba675173.mrs
+  r025_netflix_classical_rest_0f95e4fd9:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Netflix_classical-rest_0f95e4fd9944542b.yaml
+  r026_disney_domain_mrs_31cfeb93da298a:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Disney_domain-mrs_31cfeb93da298a54.mrs
+  r027_tiktok_classical_c510421d706b99d:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/TikTok_classical_c510421d706b99d3.yaml
+  r028_github_classical_66f5a463ca33f14:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/GitHub_classical_66f5a463ca33f147.yaml
+  r029_telegram_classical_ec67e1f0a4310:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Telegram_classical_ec67e1f0a43104a8.yaml
+  r030_truthsocial_no_resolve:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TruthSocial/TruthSocial_No_Resolve.yaml
+  r031_paypal_classical_3d035a8c84b7c30:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/PayPal_classical_3d035a8c84b7c305.yaml
+  r032_apple_domain_mrs_7e2479ae82882b8:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Apple_domain-mrs_7e2479ae82882b86.mrs
+  r033_apple_ipcidr_mrs_848fc07c2d4b89e:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Apple_ipcidr-mrs_848fc07c2d4b89e2.mrs
+  r034_apple_classical_rest_b2adb0dcf08:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical-rest_b2adb0dcf08c81dc.yaml
+  r035_microsoft_domain_mrs_da6a9c1ccda:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_domain-mrs_da6a9c1ccdacd1d9.mrs
+  r036_microsoft_classical_rest_5b731e8:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_classical-rest_5b731e88ceafa945.yaml
+  r037_google:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
+  r038_nintendo_domain_mrs_a8a1429d19d0:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Nintendo_domain-mrs_a8a1429d19d051f6.mrs
+  r039_epic_domain_mrs_d4b78cc91b3bbcd5:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Epic_domain-mrs_d4b78cc91b3bbcd5.mrs
+  r040_riot_domain_mrs_c4d2cc3a77aee598:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Riot_domain-mrs_c4d2cc3a77aee598.mrs
+  r041_steam_classical_30f94ece8f1dec40:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Steam_classical_30f94ece8f1dec40.yaml
+  r042_blizzard_domain_mrs_01db202407a7:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Blizzard_domain-mrs_01db202407a7a24d.mrs
+  r043_wechat_classical_b33d1fc8be9d6b0:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/WeChat_classical_b33d1fc8be9d6b0b.yaml
+  r044_amazon_classical_a4826c1f2b90230:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Amazon_classical_a4826c1f2b902306.yaml
+  r045_privatetracker_classical_4f0a2a8:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/PrivateTracker_classical_4f0a2a800d20fed0.yaml
+  r046_globalmedia_domain_mrs_2fd88f988:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_domain-mrs_2fd88f988b56e515.mrs
+  r047_globalmedia_ipcidr_mrs_c48575703:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_ipcidr-mrs_c48575703b0450c7.mrs
+  r048_globalmedia_classical_rest_4a756:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_classical-rest_4a756ba0f355977d.yaml
+  r049_global_domain_mrs_11fcf4421fdad8:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Global_domain-mrs_11fcf4421fdad82d.mrs
+  r050_global_classical_rest_ff140587ab:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/Global_classical-rest_ff140587ab5f5248.yaml
+  r051_china_domain_mrs_e758d02261cd6db:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/China_domain-mrs_e758d02261cd6dbf.mrs
+  r052_china_ipcidr_aa12dd9375fafd7f:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/China_ipcidr_aa12dd9375fafd7f.yaml
+  r053_china_classical_rest_92992f8fa66:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: yaml
+    proxy: ♻️ 非港台自动
+    url: https://magicrule.pages.dev/data/_shared/artifacts/China_classical-rest_92992f8fa661a871.yaml
+proxy-groups:
+- name: 🌐 总模式
+  type: select
+  proxies:
+  - 🚀 手动切换
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - DIRECT
+- name: 🚀 手动切换
+  type: select
+  include-all: true
+- name: ♻️ 自动选择
+  type: url-test
+  include-all: true
+  exclude-filter: 剩余流量|距离下次|套餐到期|官网|重置|台湾|TW|🇹🇼|🏳️‍🌈|IN-HKG|TR-HKG|AU-|CA-|DE-|JP-HKG|TW-HKG|US-HKG
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: ♻️ 非港台自动
+  type: url-test
+  include-all: true
+  exclude-filter: 剩余流量|距离下次|套餐到期|官网|重置|香港|HK|🇭🇰|台湾|TW|🇹🇼|🏳️‍🌈|IN-HKG|TR-HKG|AU-|CA-|DE-|JP-HKG|TW-HKG|US-HKG
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🆎 AdBlock
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🎯 国内流量
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+- name: 🚆 Speedtest
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+- name: 🚆 Longbridge
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+- name: 🚆 Futu
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+- name: 💬 Wechat
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 👨‍💻 ChatGPT
+  type: select
+  proxies:
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🏳️‍🌈 台湾节点
+  - 🌍 其他地区
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 👨‍💻 Claude
+  type: select
+  proxies:
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🏳️‍🌈 台湾节点
+  - 🌍 其他地区
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 👨‍💻 Gemini
+  type: select
+  proxies:
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🏳️‍🌈 台湾节点
+  - 🌍 其他地区
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 🍎 Intelligence
+  type: select
+  proxies:
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🏳️‍🌈 台湾节点
+  - 🌍 其他地区
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 📀 PrimeVideo
+  type: select
+  proxies:
+  - 🇺🇸 美国节点
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎦 HBO
+  type: select
+  proxies:
+  - 🇺🇸 美国节点
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 📼 TVB
+  type: select
+  proxies:
+  - 🇭🇰 香港节点
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 📺 巴哈姆特
+  type: select
+  proxies:
+  - 🏳️‍🌈 台湾节点
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 📺 Bilibili
+  type: select
+  proxies:
+  - DIRECT
+  - 🏳️‍🌈 台湾节点
+  - 🇭🇰 香港节点
+- name: 📹 YouTube
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎥 奈飞视频
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎥 Disney
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🎵 TikTok
+  type: select
+  proxies:
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🌍 其他地区
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 👨‍💻 Github
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 📲 电报消息
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 💵 TruthSocial
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 💳 PayPal
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 📀 Amazon
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🕹️ Nintendo
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 🎮 Epic
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 🎮 Riot
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 🎮 Steam
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 🎮 Blizzard
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: ⏬ PTVPN
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: ⏬ PT下载
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - 🚀 手动切换
+- name: ⏬ 下载服务
+  type: select
+  proxies:
+  - DIRECT
+  - 🌐 总模式
+  - 🚀 手动切换
+- name: 🍎 苹果服务
+  type: select
+  proxies:
+  - 🌐 总模式
+  - DIRECT
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: Ⓜ️ 微软服务
+  type: select
+  proxies:
+  - 🌐 总模式
+  - DIRECT
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+- name: 📢 谷歌服务
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🌍 国外媒体
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🚀 全球网站
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🇯🇵 日本网站
+  type: select
+  proxies:
+  - 🇯🇵 日本节点
+  - 🌐 总模式
+  - 🚀 手动切换
+  - DIRECT
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🌐 总模式
+  - ♻️ 自动选择
+  - ♻️ 非港台自动
+  - 🇭🇰 香港节点
+  - 🏳️‍🌈 台湾节点
+  - 🇸🇬 坡县节点
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🌍 其他地区
+  - 🚀 手动切换
+  - DIRECT
+- name: 🇭🇰 香港节点
+  type: url-test
+  include-all: true
+  filter: (🇭🇰|香港|HK)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🏳️‍🌈 台湾节点
+  type: url-test
+  include-all: true
+  filter: (🏳️‍🌈|🇹🇼|台湾|TW)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇸🇬 坡县节点
+  type: url-test
+  include-all: true
+  filter: (🇸🇬|新加坡|坡县|SG)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇯🇵 日本节点
+  type: url-test
+  include-all: true
+  filter: (🇯🇵|日本|JP)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🇺🇸 美国节点
+  type: url-test
+  include-all: true
+  filter: (🇺🇸|🇺🇲|美国|US)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🌍 其他地区
+  type: url-test
+  include-all: true
+  filter: (🇰🇷|🇨🇦|🇬🇧|🇫🇷|🇩🇪|🇹🇷|韩国|加拿大|英国|法国|德国|土耳其|KR|CA|UK|FR|DE|TR)
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+rules:
+- RULE-SET,r001_synology,🎯 国内流量
+- RULE-SET,r002_proxy,🚀 全球网站
+- DOMAIN,magicrule.pages.dev,♻️ 非港台自动
+- RULE-SET,r003_ptwithvpn,⏬ PTVPN
+- RULE-SET,r004_ptwithdirect,🎯 国内流量
+- RULE-SET,r005_btdownload,⏬ PT下载
+- AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+- RULE-SET,r006_category_ads_all,🆎 AdBlock
+- RULE-SET,r007_speedtest_domain_mrs_d6468ba9b1e,🚆 Speedtest
+- RULE-SET,r008_speedtest_classical_rest_f777b6b,🚆 Speedtest
+- RULE-SET,r009_longbridge,🚆 Longbridge
+- RULE-SET,r010_futu_domain,🚆 Futu
+- RULE-SET,r011_futu_ip,🚆 Futu
+- RULE-SET,r012_openai_classical_cda01886e7b2ee6,👨‍💻 ChatGPT
+- RULE-SET,r013_anthropic_classical_e8dc18b70475,👨‍💻 Claude
+- RULE-SET,r014_gemini_classical_5cce94bda31ad8d,👨‍💻 Gemini
+- RULE-SET,r015_appleintelligence_domain_mrs_bcb,🍎 Intelligence
+- RULE-SET,r016_amazonprimevideo_classical_d392e,📀 PrimeVideo
+- RULE-SET,r017_hbo_domain_mrs_f7e8e0706520ca2f,🎦 HBO
+- RULE-SET,r018_tvb_domain_mrs_d6b55998d937ed59,📼 TVB
+- RULE-SET,r019_bahamut_domain_mrs_4da946cf34cac,📺 巴哈姆特
+- RULE-SET,r020_bilibili_domain_mrs_3d436f357338,📺 Bilibili
+- RULE-SET,r021_bilibili_ipcidr_mrs_269042e7895b,📺 Bilibili,no-resolve
+- RULE-SET,r022_youtube_classical_59b6d0fe3b15c1,📹 YouTube
+- RULE-SET,r023_netflix_domain_mrs_e186b4515be19,🎥 奈飞视频
+- RULE-SET,r024_netflix_ipcidr_mrs_91e76c41ba675,🎥 奈飞视频,no-resolve
+- RULE-SET,r025_netflix_classical_rest_0f95e4fd9,🎥 奈飞视频
+- RULE-SET,r026_disney_domain_mrs_31cfeb93da298a,🎥 Disney
+- RULE-SET,r027_tiktok_classical_c510421d706b99d,🎵 TikTok
+- RULE-SET,r028_github_classical_66f5a463ca33f14,👨‍💻 Github
+- RULE-SET,r029_telegram_classical_ec67e1f0a4310,📲 电报消息
+- RULE-SET,r030_truthsocial_no_resolve,💵 TruthSocial
+- RULE-SET,r031_paypal_classical_3d035a8c84b7c30,💳 PayPal
+- RULE-SET,r032_apple_domain_mrs_7e2479ae82882b8,🍎 苹果服务
+- RULE-SET,r033_apple_ipcidr_mrs_848fc07c2d4b89e,🍎 苹果服务,no-resolve
+- RULE-SET,r034_apple_classical_rest_b2adb0dcf08,🍎 苹果服务
+- RULE-SET,r035_microsoft_domain_mrs_da6a9c1ccda,Ⓜ️ 微软服务
+- RULE-SET,r036_microsoft_classical_rest_5b731e8,Ⓜ️ 微软服务
+- RULE-SET,r037_google,📢 谷歌服务
+- RULE-SET,r038_nintendo_domain_mrs_a8a1429d19d0,🕹️ Nintendo
+- RULE-SET,r039_epic_domain_mrs_d4b78cc91b3bbcd5,🎮 Epic
+- RULE-SET,r040_riot_domain_mrs_c4d2cc3a77aee598,🎮 Riot
+- RULE-SET,r041_steam_classical_30f94ece8f1dec40,🎮 Steam
+- RULE-SET,r042_blizzard_domain_mrs_01db202407a7,🎮 Blizzard
+- RULE-SET,r043_wechat_classical_b33d1fc8be9d6b0,💬 Wechat
+- RULE-SET,r044_amazon_classical_a4826c1f2b90230,📀 Amazon
+- RULE-SET,r045_privatetracker_classical_4f0a2a8,⏬ 下载服务
+- RULE-SET,r046_globalmedia_domain_mrs_2fd88f988,🌍 国外媒体
+- RULE-SET,r047_globalmedia_ipcidr_mrs_c48575703,🌍 国外媒体,no-resolve
+- RULE-SET,r048_globalmedia_classical_rest_4a756,🌍 国外媒体
+- RULE-SET,r049_global_domain_mrs_11fcf4421fdad8,🚀 全球网站
+- RULE-SET,r050_global_classical_rest_ff140587ab,🚀 全球网站
+- RULE-SET,r051_china_domain_mrs_e758d02261cd6db,🎯 国内流量
+- RULE-SET,r052_china_ipcidr_aa12dd9375fafd7f,🎯 国内流量,no-resolve
+- RULE-SET,r053_china_classical_rest_92992f8fa66,🎯 国内流量
+- GEOIP,CN,🎯 国内流量
+- GEOIP,JP,🇯🇵 日本网站
+- MATCH,🐟 漏网之鱼
